@@ -7,7 +7,7 @@ import express from 'express';
 dotenv.config();
 
 // Routes
-import v1UserRouter from "./v1/routes/UserRoutes.ts";
+import v1UserRouter from "./v1/routes/UserRoute.ts";
 
 // Constants
 const app  = express();
